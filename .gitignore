@@ -1,0 +1,13 @@
+build/
+obj-*/
+artifacts/
+*.deb
+*.ddeb
+*.buildinfo
+*.changes
+debian/.debhelper/
+debian/pemoji/
+debian/*.substvars
+debian/*.debhelper*
+debian/files
+debian/debhelper-build-stamp

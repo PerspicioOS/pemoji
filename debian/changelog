@@ -1,0 +1,5 @@
+pemoji (0.1.0) unstable; urgency=medium
+
+  * Initial release with bilingual search, favorites and optional history.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Sat, 26 Dec 2026 07:52:00 -0300

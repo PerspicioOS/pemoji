@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=PEmoji
+GenericName=Emoji picker
+GenericName[pt_BR]=Seletor de emojis
+Comment=Search and copy emojis offline
+Comment[pt_BR]=Pesquise e copie emojis sem internet
+Exec=pemoji
+Icon=pemoji
+Terminal=false
+Categories=Utility;
+Keywords=emoji;symbol;clipboard;
+Keywords[pt_BR]=emoji;símbolo;copiar;
+StartupNotify=true

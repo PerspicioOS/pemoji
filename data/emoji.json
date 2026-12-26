@@ -1,0 +1,4940 @@
+[
+  {
+    "emoji": "😀",
+    "pt": "rosto sorridente",
+    "en": "grinning face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😃",
+    "pt": "sorriso olhos grandes",
+    "en": "smiling face with open mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😄",
+    "pt": "sorriso feliz",
+    "en": "smiling face with open mouth and smiling eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😁",
+    "pt": "sorriso radiante",
+    "en": "grinning face with smiling eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😆",
+    "pt": "risada",
+    "en": "smiling face with open mouth and tightly-closed eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😅",
+    "pt": "suor alívio",
+    "en": "smiling face with open mouth and cold sweat",
+    "category": "faces"
+  },
+  {
+    "emoji": "😂",
+    "pt": "lágrimas de alegria",
+    "en": "face with tears of joy",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤣",
+    "pt": "rolando de rir",
+    "en": "rolling on the floor laughing",
+    "category": "faces"
+  },
+  {
+    "emoji": "🙂",
+    "pt": "sorriso leve",
+    "en": "slightly smiling face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🙃",
+    "pt": "rosto invertido",
+    "en": "upside-down face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😉",
+    "pt": "piscada",
+    "en": "winking face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😊",
+    "pt": "sorriso tímido",
+    "en": "smiling face with smiling eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😇",
+    "pt": "anjo",
+    "en": "smiling face with halo",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥰",
+    "pt": "apaixonado",
+    "en": "smiling face with smiling eyes and three hearts",
+    "category": "faces"
+  },
+  {
+    "emoji": "😍",
+    "pt": "olhos de coração",
+    "en": "smiling face with heart-shaped eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤩",
+    "pt": "olhos de estrela",
+    "en": "grinning face with star eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😘",
+    "pt": "beijo coração",
+    "en": "face throwing a kiss",
+    "category": "faces"
+  },
+  {
+    "emoji": "😗",
+    "pt": "beijo",
+    "en": "kissing face",
+    "category": "faces"
+  },
+  {
+    "emoji": "☺️",
+    "pt": "sorriso",
+    "en": "white smiling face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😚",
+    "pt": "beijo olhos fechados",
+    "en": "kissing face with closed eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😙",
+    "pt": "beijo sorridente",
+    "en": "kissing face with smiling eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥲",
+    "pt": "sorriso com lágrima",
+    "en": "smiling face with tear",
+    "category": "faces"
+  },
+  {
+    "emoji": "😋",
+    "pt": "delicioso",
+    "en": "face savouring delicious food",
+    "category": "faces"
+  },
+  {
+    "emoji": "😛",
+    "pt": "língua",
+    "en": "face with stuck-out tongue",
+    "category": "faces"
+  },
+  {
+    "emoji": "😜",
+    "pt": "língua piscada",
+    "en": "face with stuck-out tongue and winking eye",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤪",
+    "pt": "maluco",
+    "en": "grinning face with one large and one small eye",
+    "category": "faces"
+  },
+  {
+    "emoji": "😝",
+    "pt": "língua olhos fechados",
+    "en": "face with stuck-out tongue and tightly-closed eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤑",
+    "pt": "dinheiro",
+    "en": "money-mouth face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤗",
+    "pt": "abraço",
+    "en": "hugging face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤭",
+    "pt": "mão na boca",
+    "en": "smiling face with smiling eyes and hand covering mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "🫢",
+    "pt": "surpresa mão boca",
+    "en": "face with open eyes and hand over mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "🫣",
+    "pt": "espiando",
+    "en": "face with peeking eye",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤫",
+    "pt": "silêncio",
+    "en": "face with finger covering closed lips",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤔",
+    "pt": "pensando",
+    "en": "thinking face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🫡",
+    "pt": "continência saudação",
+    "en": "saluting face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤐",
+    "pt": "boca fechada",
+    "en": "zipper-mouth face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤨",
+    "pt": "sobrancelha",
+    "en": "face with one eyebrow raised",
+    "category": "faces"
+  },
+  {
+    "emoji": "😐",
+    "pt": "neutro",
+    "en": "neutral face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😑",
+    "pt": "sem expressão",
+    "en": "expressionless face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😶",
+    "pt": "sem boca",
+    "en": "face without mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "🫥",
+    "pt": "invisível",
+    "en": "dotted line face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😏",
+    "pt": "sorriso malicioso",
+    "en": "smirking face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😒",
+    "pt": "descontente",
+    "en": "unamused face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🙄",
+    "pt": "revirando olhos",
+    "en": "face with rolling eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😬",
+    "pt": "careta",
+    "en": "grimacing face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😮‍💨",
+    "pt": "suspiro",
+    "en": "face with open mouth dash symbol",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤥",
+    "pt": "mentira",
+    "en": "lying face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😌",
+    "pt": "alívio",
+    "en": "relieved face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😔",
+    "pt": "triste pensativo",
+    "en": "pensive face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😪",
+    "pt": "sonolento",
+    "en": "sleepy face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤤",
+    "pt": "babando",
+    "en": "drooling face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😴",
+    "pt": "dormindo",
+    "en": "sleeping face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😷",
+    "pt": "máscara",
+    "en": "face with medical mask",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤒",
+    "pt": "febre",
+    "en": "face with thermometer",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤕",
+    "pt": "machucado",
+    "en": "face with head-bandage",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤢",
+    "pt": "enjoo",
+    "en": "nauseated face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤮",
+    "pt": "vômito",
+    "en": "face with open mouth vomiting",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤧",
+    "pt": "espirro",
+    "en": "sneezing face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥵",
+    "pt": "calor",
+    "en": "overheated face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥶",
+    "pt": "frio",
+    "en": "freezing face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥴",
+    "pt": "tonto",
+    "en": "face with uneven eyes and wavy mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😵",
+    "pt": "atordoado",
+    "en": "dizzy face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤯",
+    "pt": "cabeça explodindo",
+    "en": "shocked face with exploding head",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤠",
+    "pt": "caubói",
+    "en": "face with cowboy hat",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥳",
+    "pt": "festa",
+    "en": "face with party horn and party hat",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥸",
+    "pt": "disfarce",
+    "en": "disguised face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😎",
+    "pt": "óculos escuros",
+    "en": "smiling face with sunglasses",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤓",
+    "pt": "nerd",
+    "en": "nerd face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🧐",
+    "pt": "monóculo",
+    "en": "face with monocle",
+    "category": "faces"
+  },
+  {
+    "emoji": "😕",
+    "pt": "confuso",
+    "en": "confused face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🫤",
+    "pt": "boca diagonal",
+    "en": "face with diagonal mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😟",
+    "pt": "preocupado",
+    "en": "worried face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🙁",
+    "pt": "triste",
+    "en": "slightly frowning face",
+    "category": "faces"
+  },
+  {
+    "emoji": "☹️",
+    "pt": "tristeza",
+    "en": "white frowning face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😮",
+    "pt": "surpreso",
+    "en": "face with open mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😯",
+    "pt": "espanto",
+    "en": "hushed face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😲",
+    "pt": "chocado",
+    "en": "astonished face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😳",
+    "pt": "vergonha",
+    "en": "flushed face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥺",
+    "pt": "súplica",
+    "en": "face with pleading eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥹",
+    "pt": "emocionado",
+    "en": "face holding back tears",
+    "category": "faces"
+  },
+  {
+    "emoji": "😦",
+    "pt": "angústia",
+    "en": "frowning face with open mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😧",
+    "pt": "aflição",
+    "en": "anguished face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😨",
+    "pt": "medo",
+    "en": "fearful face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😰",
+    "pt": "ansiedade",
+    "en": "face with open mouth and cold sweat",
+    "category": "faces"
+  },
+  {
+    "emoji": "😥",
+    "pt": "triste aliviado",
+    "en": "disappointed but relieved face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😢",
+    "pt": "choro",
+    "en": "crying face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😭",
+    "pt": "chorando muito",
+    "en": "loudly crying face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😱",
+    "pt": "grito",
+    "en": "face screaming in fear",
+    "category": "faces"
+  },
+  {
+    "emoji": "😖",
+    "pt": "confusão",
+    "en": "confounded face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😣",
+    "pt": "perseverança",
+    "en": "persevering face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😞",
+    "pt": "decepção",
+    "en": "disappointed face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😓",
+    "pt": "suor",
+    "en": "face with cold sweat",
+    "category": "faces"
+  },
+  {
+    "emoji": "😩",
+    "pt": "cansaço",
+    "en": "weary face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😫",
+    "pt": "exausto",
+    "en": "tired face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🥱",
+    "pt": "bocejo",
+    "en": "yawning face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😤",
+    "pt": "bufando",
+    "en": "face with look of triumph",
+    "category": "faces"
+  },
+  {
+    "emoji": "😡",
+    "pt": "raiva",
+    "en": "pouting face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😠",
+    "pt": "bravo",
+    "en": "angry face",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤬",
+    "pt": "palavrão",
+    "en": "serious face with symbols covering mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😈",
+    "pt": "diabinho",
+    "en": "smiling face with horns",
+    "category": "faces"
+  },
+  {
+    "emoji": "👿",
+    "pt": "diabo bravo",
+    "en": "imp",
+    "category": "faces"
+  },
+  {
+    "emoji": "💀",
+    "pt": "caveira",
+    "en": "skull",
+    "category": "faces"
+  },
+  {
+    "emoji": "☠️",
+    "pt": "caveira ossos",
+    "en": "skull and crossbones",
+    "category": "faces"
+  },
+  {
+    "emoji": "💩",
+    "pt": "cocô",
+    "en": "pile of poo",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤡",
+    "pt": "palhaço",
+    "en": "clown face",
+    "category": "faces"
+  },
+  {
+    "emoji": "👹",
+    "pt": "ogro",
+    "en": "japanese ogre",
+    "category": "faces"
+  },
+  {
+    "emoji": "👺",
+    "pt": "duende",
+    "en": "japanese goblin",
+    "category": "faces"
+  },
+  {
+    "emoji": "👻",
+    "pt": "fantasma",
+    "en": "ghost",
+    "category": "faces"
+  },
+  {
+    "emoji": "👽",
+    "pt": "alienígena",
+    "en": "extraterrestrial alien",
+    "category": "faces"
+  },
+  {
+    "emoji": "👾",
+    "pt": "monstro alienígena",
+    "en": "alien monster",
+    "category": "faces"
+  },
+  {
+    "emoji": "🤖",
+    "pt": "robô",
+    "en": "robot face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😺",
+    "pt": "gato sorridente",
+    "en": "smiling cat face with open mouth",
+    "category": "faces"
+  },
+  {
+    "emoji": "😸",
+    "pt": "gato feliz",
+    "en": "grinning cat face with smiling eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😹",
+    "pt": "gato rindo",
+    "en": "cat face with tears of joy",
+    "category": "faces"
+  },
+  {
+    "emoji": "😻",
+    "pt": "gato apaixonado",
+    "en": "smiling cat face with heart-shaped eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "😼",
+    "pt": "gato irônico",
+    "en": "cat face with wry smile",
+    "category": "faces"
+  },
+  {
+    "emoji": "😽",
+    "pt": "gato beijo",
+    "en": "kissing cat face with closed eyes",
+    "category": "faces"
+  },
+  {
+    "emoji": "🙀",
+    "pt": "gato assustado",
+    "en": "weary cat face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😿",
+    "pt": "gato chorando",
+    "en": "crying cat face",
+    "category": "faces"
+  },
+  {
+    "emoji": "😾",
+    "pt": "gato bravo",
+    "en": "pouting cat face",
+    "category": "faces"
+  },
+  {
+    "emoji": "👋",
+    "pt": "aceno mão",
+    "en": "waving hand sign",
+    "category": "people"
+  },
+  {
+    "emoji": "🤚",
+    "pt": "dorso mão",
+    "en": "raised back of hand",
+    "category": "people"
+  },
+  {
+    "emoji": "🖐️",
+    "pt": "mão aberta",
+    "en": "raised hand with fingers splayed",
+    "category": "people"
+  },
+  {
+    "emoji": "✋",
+    "pt": "mão levantada",
+    "en": "raised hand",
+    "category": "people"
+  },
+  {
+    "emoji": "🖖",
+    "pt": "saudação vulcana",
+    "en": "raised hand with part between middle and ring fingers",
+    "category": "people"
+  },
+  {
+    "emoji": "👌",
+    "pt": "ok",
+    "en": "ok hand sign",
+    "category": "people"
+  },
+  {
+    "emoji": "🤌",
+    "pt": "dedos juntos",
+    "en": "pinched fingers",
+    "category": "people"
+  },
+  {
+    "emoji": "🤏",
+    "pt": "pitada",
+    "en": "pinching hand",
+    "category": "people"
+  },
+  {
+    "emoji": "✌️",
+    "pt": "vitória paz",
+    "en": "victory hand",
+    "category": "people"
+  },
+  {
+    "emoji": "🤞",
+    "pt": "dedos cruzados",
+    "en": "hand with index and middle fingers crossed",
+    "category": "people"
+  },
+  {
+    "emoji": "🫰",
+    "pt": "coração dedos",
+    "en": "hand with index finger and thumb crossed",
+    "category": "people"
+  },
+  {
+    "emoji": "🤟",
+    "pt": "amo você",
+    "en": "i love you hand sign",
+    "category": "people"
+  },
+  {
+    "emoji": "🤘",
+    "pt": "rock",
+    "en": "sign of the horns",
+    "category": "people"
+  },
+  {
+    "emoji": "🤙",
+    "pt": "me liga",
+    "en": "call me hand",
+    "category": "people"
+  },
+  {
+    "emoji": "👈",
+    "pt": "esquerda",
+    "en": "white left pointing backhand index",
+    "category": "people"
+  },
+  {
+    "emoji": "👉",
+    "pt": "direita",
+    "en": "white right pointing backhand index",
+    "category": "people"
+  },
+  {
+    "emoji": "👆",
+    "pt": "cima",
+    "en": "white up pointing backhand index",
+    "category": "people"
+  },
+  {
+    "emoji": "👇",
+    "pt": "baixo",
+    "en": "white down pointing backhand index",
+    "category": "people"
+  },
+  {
+    "emoji": "☝️",
+    "pt": "indicador",
+    "en": "white up pointing index",
+    "category": "people"
+  },
+  {
+    "emoji": "🫵",
+    "pt": "apontando você",
+    "en": "index pointing at the viewer",
+    "category": "people"
+  },
+  {
+    "emoji": "👍",
+    "pt": "joinha positivo",
+    "en": "thumbs up sign",
+    "category": "people"
+  },
+  {
+    "emoji": "👎",
+    "pt": "negativo",
+    "en": "thumbs down sign",
+    "category": "people"
+  },
+  {
+    "emoji": "✊",
+    "pt": "punho",
+    "en": "raised fist",
+    "category": "people"
+  },
+  {
+    "emoji": "👊",
+    "pt": "soco",
+    "en": "fisted hand sign",
+    "category": "people"
+  },
+  {
+    "emoji": "🤛",
+    "pt": "punho esquerdo",
+    "en": "left-facing fist",
+    "category": "people"
+  },
+  {
+    "emoji": "🤜",
+    "pt": "punho direito",
+    "en": "right-facing fist",
+    "category": "people"
+  },
+  {
+    "emoji": "👏",
+    "pt": "palmas",
+    "en": "clapping hands sign",
+    "category": "people"
+  },
+  {
+    "emoji": "🙌",
+    "pt": "mãos levantadas",
+    "en": "person raising both hands in celebration",
+    "category": "people"
+  },
+  {
+    "emoji": "👐",
+    "pt": "mãos abertas",
+    "en": "open hands sign",
+    "category": "people"
+  },
+  {
+    "emoji": "🤲",
+    "pt": "palmas juntas",
+    "en": "palms up together",
+    "category": "people"
+  },
+  {
+    "emoji": "🤝",
+    "pt": "aperto de mãos",
+    "en": "handshake",
+    "category": "people"
+  },
+  {
+    "emoji": "🙏",
+    "pt": "oração obrigado",
+    "en": "person with folded hands",
+    "category": "people"
+  },
+  {
+    "emoji": "✍️",
+    "pt": "escrevendo",
+    "en": "writing hand",
+    "category": "people"
+  },
+  {
+    "emoji": "💅",
+    "pt": "unhas",
+    "en": "nail polish",
+    "category": "people"
+  },
+  {
+    "emoji": "🤳",
+    "pt": "selfie",
+    "en": "selfie",
+    "category": "people"
+  },
+  {
+    "emoji": "💪",
+    "pt": "força músculo",
+    "en": "flexed biceps",
+    "category": "people"
+  },
+  {
+    "emoji": "🦾",
+    "pt": "braço mecânico",
+    "en": "mechanical arm",
+    "category": "people"
+  },
+  {
+    "emoji": "🦿",
+    "pt": "perna mecânica",
+    "en": "mechanical leg",
+    "category": "people"
+  },
+  {
+    "emoji": "🦵",
+    "pt": "perna",
+    "en": "leg",
+    "category": "people"
+  },
+  {
+    "emoji": "🦶",
+    "pt": "pé",
+    "en": "foot",
+    "category": "people"
+  },
+  {
+    "emoji": "👂",
+    "pt": "orelha",
+    "en": "ear",
+    "category": "people"
+  },
+  {
+    "emoji": "👃",
+    "pt": "nariz",
+    "en": "nose",
+    "category": "people"
+  },
+  {
+    "emoji": "🧠",
+    "pt": "cérebro",
+    "en": "brain",
+    "category": "people"
+  },
+  {
+    "emoji": "🫀",
+    "pt": "coração anatômico",
+    "en": "anatomical heart",
+    "category": "people"
+  },
+  {
+    "emoji": "🫁",
+    "pt": "pulmões",
+    "en": "lungs",
+    "category": "people"
+  },
+  {
+    "emoji": "🦷",
+    "pt": "dente",
+    "en": "tooth",
+    "category": "people"
+  },
+  {
+    "emoji": "🦴",
+    "pt": "osso",
+    "en": "bone",
+    "category": "people"
+  },
+  {
+    "emoji": "👀",
+    "pt": "olhos",
+    "en": "eyes",
+    "category": "people"
+  },
+  {
+    "emoji": "👁️",
+    "pt": "olho",
+    "en": "eye",
+    "category": "people"
+  },
+  {
+    "emoji": "👅",
+    "pt": "língua",
+    "en": "tongue",
+    "category": "people"
+  },
+  {
+    "emoji": "👄",
+    "pt": "boca",
+    "en": "mouth",
+    "category": "people"
+  },
+  {
+    "emoji": "👶",
+    "pt": "bebê",
+    "en": "baby",
+    "category": "people"
+  },
+  {
+    "emoji": "🧒",
+    "pt": "criança",
+    "en": "child",
+    "category": "people"
+  },
+  {
+    "emoji": "👦",
+    "pt": "menino",
+    "en": "boy",
+    "category": "people"
+  },
+  {
+    "emoji": "👧",
+    "pt": "menina",
+    "en": "girl",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑",
+    "pt": "pessoa",
+    "en": "adult",
+    "category": "people"
+  },
+  {
+    "emoji": "👨",
+    "pt": "homem",
+    "en": "man",
+    "category": "people"
+  },
+  {
+    "emoji": "👩",
+    "pt": "mulher",
+    "en": "woman",
+    "category": "people"
+  },
+  {
+    "emoji": "👴",
+    "pt": "idoso",
+    "en": "older man",
+    "category": "people"
+  },
+  {
+    "emoji": "👵",
+    "pt": "idosa",
+    "en": "older woman",
+    "category": "people"
+  },
+  {
+    "emoji": "🧔",
+    "pt": "barba",
+    "en": "bearded person",
+    "category": "people"
+  },
+  {
+    "emoji": "👮",
+    "pt": "policial",
+    "en": "police officer",
+    "category": "people"
+  },
+  {
+    "emoji": "👷",
+    "pt": "trabalhador construção",
+    "en": "construction worker",
+    "category": "people"
+  },
+  {
+    "emoji": "💂",
+    "pt": "guarda",
+    "en": "guardsman",
+    "category": "people"
+  },
+  {
+    "emoji": "🕵️",
+    "pt": "detetive",
+    "en": "sleuth or spy",
+    "category": "people"
+  },
+  {
+    "emoji": "👨‍💻",
+    "pt": "programador",
+    "en": "man technologist programmer",
+    "category": "people"
+  },
+  {
+    "emoji": "👩‍💻",
+    "pt": "programadora",
+    "en": "woman technologist programmer",
+    "category": "people"
+  },
+  {
+    "emoji": "👨‍🚒",
+    "pt": "bombeiro",
+    "en": "man firefighter",
+    "category": "people"
+  },
+  {
+    "emoji": "👩‍⚕️",
+    "pt": "médica",
+    "en": "woman health worker",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑‍🚀",
+    "pt": "astronauta",
+    "en": "astronaut",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑‍🍳",
+    "pt": "cozinheiro",
+    "en": "cook",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑‍🏫",
+    "pt": "professor",
+    "en": "teacher",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑‍🌾",
+    "pt": "agricultor",
+    "en": "farmer",
+    "category": "people"
+  },
+  {
+    "emoji": "👰",
+    "pt": "noiva",
+    "en": "bride with veil",
+    "category": "people"
+  },
+  {
+    "emoji": "🤵",
+    "pt": "noivo",
+    "en": "man in tuxedo",
+    "category": "people"
+  },
+  {
+    "emoji": "🤰",
+    "pt": "grávida",
+    "en": "pregnant woman",
+    "category": "people"
+  },
+  {
+    "emoji": "🙋",
+    "pt": "mão levantada",
+    "en": "happy person raising one hand",
+    "category": "people"
+  },
+  {
+    "emoji": "🙅",
+    "pt": "gesto não",
+    "en": "face with no good gesture",
+    "category": "people"
+  },
+  {
+    "emoji": "🙆",
+    "pt": "gesto sim",
+    "en": "face with ok gesture",
+    "category": "people"
+  },
+  {
+    "emoji": "🤷",
+    "pt": "não sei",
+    "en": "shrug",
+    "category": "people"
+  },
+  {
+    "emoji": "🤦",
+    "pt": "mão no rosto",
+    "en": "face palm",
+    "category": "people"
+  },
+  {
+    "emoji": "💃",
+    "pt": "dançarina",
+    "en": "dancer",
+    "category": "people"
+  },
+  {
+    "emoji": "🕺",
+    "pt": "dançarino",
+    "en": "man dancing",
+    "category": "people"
+  },
+  {
+    "emoji": "🚶",
+    "pt": "caminhando",
+    "en": "pedestrian",
+    "category": "people"
+  },
+  {
+    "emoji": "🏃",
+    "pt": "correndo",
+    "en": "runner",
+    "category": "people"
+  },
+  {
+    "emoji": "🧘",
+    "pt": "meditação",
+    "en": "person in lotus position",
+    "category": "people"
+  },
+  {
+    "emoji": "👪",
+    "pt": "família",
+    "en": "family",
+    "category": "people"
+  },
+  {
+    "emoji": "🫂",
+    "pt": "abraço pessoas",
+    "en": "people hugging",
+    "category": "people"
+  },
+  {
+    "emoji": "🐶",
+    "pt": "cachorro cão",
+    "en": "dog face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐱",
+    "pt": "gato",
+    "en": "cat face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐭",
+    "pt": "rato",
+    "en": "mouse face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐹",
+    "pt": "hamster",
+    "en": "hamster face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐰",
+    "pt": "coelho",
+    "en": "rabbit face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦊",
+    "pt": "raposa",
+    "en": "fox face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐻",
+    "pt": "urso",
+    "en": "bear face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐼",
+    "pt": "panda",
+    "en": "panda face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐨",
+    "pt": "coala",
+    "en": "koala",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐯",
+    "pt": "tigre",
+    "en": "tiger face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦁",
+    "pt": "leão",
+    "en": "lion face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐮",
+    "pt": "vaca",
+    "en": "cow face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐷",
+    "pt": "porco",
+    "en": "pig face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐸",
+    "pt": "sapo",
+    "en": "frog face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐵",
+    "pt": "macaco",
+    "en": "monkey face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐔",
+    "pt": "galinha",
+    "en": "chicken",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐧",
+    "pt": "pinguim",
+    "en": "penguin",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐦",
+    "pt": "pássaro",
+    "en": "bird",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐤",
+    "pt": "pintinho",
+    "en": "baby chick",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦆",
+    "pt": "pato",
+    "en": "duck",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦅",
+    "pt": "águia falcão",
+    "en": "eagle",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦉",
+    "pt": "coruja",
+    "en": "owl",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦇",
+    "pt": "morcego",
+    "en": "bat",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐺",
+    "pt": "lobo",
+    "en": "wolf face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐗",
+    "pt": "javali",
+    "en": "boar",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐴",
+    "pt": "cavalo",
+    "en": "horse face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦄",
+    "pt": "unicórnio",
+    "en": "unicorn face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐝",
+    "pt": "abelha",
+    "en": "honeybee",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦋",
+    "pt": "borboleta",
+    "en": "butterfly",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐌",
+    "pt": "caracol",
+    "en": "snail",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐞",
+    "pt": "joaninha",
+    "en": "lady beetle",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐜",
+    "pt": "formiga",
+    "en": "ant",
+    "category": "nature"
+  },
+  {
+    "emoji": "🕷️",
+    "pt": "aranha",
+    "en": "spider",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦂",
+    "pt": "escorpião",
+    "en": "scorpion",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐢",
+    "pt": "tartaruga",
+    "en": "turtle",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐍",
+    "pt": "cobra",
+    "en": "snake",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦎",
+    "pt": "lagarto",
+    "en": "lizard",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐙",
+    "pt": "polvo",
+    "en": "octopus",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦑",
+    "pt": "lula",
+    "en": "squid",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦀",
+    "pt": "caranguejo",
+    "en": "crab",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐠",
+    "pt": "peixe tropical",
+    "en": "tropical fish",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐟",
+    "pt": "peixe",
+    "en": "fish",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐬",
+    "pt": "golfinho",
+    "en": "dolphin",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐳",
+    "pt": "baleia",
+    "en": "spouting whale",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦈",
+    "pt": "tubarão",
+    "en": "shark",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐊",
+    "pt": "crocodilo",
+    "en": "crocodile",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐘",
+    "pt": "elefante",
+    "en": "elephant",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦒",
+    "pt": "girafa",
+    "en": "giraffe face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦓",
+    "pt": "zebra",
+    "en": "zebra face",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦘",
+    "pt": "canguru",
+    "en": "kangaroo",
+    "category": "nature"
+  },
+  {
+    "emoji": "🦥",
+    "pt": "preguiça",
+    "en": "sloth",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐕",
+    "pt": "cão",
+    "en": "dog",
+    "category": "nature"
+  },
+  {
+    "emoji": "🐈",
+    "pt": "gato animal",
+    "en": "cat",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌵",
+    "pt": "cacto",
+    "en": "cactus",
+    "category": "nature"
+  },
+  {
+    "emoji": "🎄",
+    "pt": "árvore natal",
+    "en": "christmas tree",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌲",
+    "pt": "pinheiro",
+    "en": "evergreen tree",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌳",
+    "pt": "árvore",
+    "en": "deciduous tree",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌴",
+    "pt": "palmeira",
+    "en": "palm tree",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌱",
+    "pt": "muda",
+    "en": "seedling",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌿",
+    "pt": "erva",
+    "en": "herb",
+    "category": "nature"
+  },
+  {
+    "emoji": "☘️",
+    "pt": "trevo",
+    "en": "shamrock",
+    "category": "nature"
+  },
+  {
+    "emoji": "🍀",
+    "pt": "trevo sorte",
+    "en": "four leaf clover",
+    "category": "nature"
+  },
+  {
+    "emoji": "🍁",
+    "pt": "folha bordo",
+    "en": "maple leaf",
+    "category": "nature"
+  },
+  {
+    "emoji": "🍂",
+    "pt": "folha outono",
+    "en": "fallen leaf",
+    "category": "nature"
+  },
+  {
+    "emoji": "🍃",
+    "pt": "folha vento",
+    "en": "leaf fluttering in wind",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌷",
+    "pt": "tulipa",
+    "en": "tulip",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌹",
+    "pt": "rosa",
+    "en": "rose",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌺",
+    "pt": "hibisco",
+    "en": "hibiscus",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌸",
+    "pt": "flor cerejeira",
+    "en": "cherry blossom",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌻",
+    "pt": "girassol",
+    "en": "sunflower",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌼",
+    "pt": "flor",
+    "en": "blossom",
+    "category": "nature"
+  },
+  {
+    "emoji": "💐",
+    "pt": "buquê",
+    "en": "bouquet",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌍",
+    "pt": "terra áfrica",
+    "en": "earth globe europe-africa",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌎",
+    "pt": "terra américa",
+    "en": "earth globe americas",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌏",
+    "pt": "terra ásia",
+    "en": "earth globe asia-australia",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌙",
+    "pt": "lua",
+    "en": "crescent moon",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌕",
+    "pt": "lua cheia",
+    "en": "full moon symbol",
+    "category": "nature"
+  },
+  {
+    "emoji": "⭐",
+    "pt": "estrela",
+    "en": "white medium star",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌟",
+    "pt": "estrela brilhante",
+    "en": "glowing star",
+    "category": "nature"
+  },
+  {
+    "emoji": "✨",
+    "pt": "brilhos",
+    "en": "sparkles",
+    "category": "nature"
+  },
+  {
+    "emoji": "☀️",
+    "pt": "sol",
+    "en": "black sun with rays",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌤️",
+    "pt": "sol nuvem",
+    "en": "white sun with small cloud",
+    "category": "nature"
+  },
+  {
+    "emoji": "☁️",
+    "pt": "nuvem",
+    "en": "cloud",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌧️",
+    "pt": "chuva",
+    "en": "cloud with rain",
+    "category": "nature"
+  },
+  {
+    "emoji": "⛈️",
+    "pt": "tempestade",
+    "en": "thunder cloud and rain",
+    "category": "nature"
+  },
+  {
+    "emoji": "⚡",
+    "pt": "raio",
+    "en": "high voltage sign",
+    "category": "nature"
+  },
+  {
+    "emoji": "❄️",
+    "pt": "neve",
+    "en": "snowflake",
+    "category": "nature"
+  },
+  {
+    "emoji": "☃️",
+    "pt": "boneco neve",
+    "en": "snowman",
+    "category": "nature"
+  },
+  {
+    "emoji": "🔥",
+    "pt": "fogo",
+    "en": "fire",
+    "category": "nature"
+  },
+  {
+    "emoji": "💧",
+    "pt": "gota água",
+    "en": "droplet",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌊",
+    "pt": "onda",
+    "en": "water wave",
+    "category": "nature"
+  },
+  {
+    "emoji": "🌈",
+    "pt": "arco íris",
+    "en": "rainbow",
+    "category": "nature"
+  },
+  {
+    "emoji": "🍏",
+    "pt": "maçã verde",
+    "en": "green apple",
+    "category": "food"
+  },
+  {
+    "emoji": "🍎",
+    "pt": "maçã",
+    "en": "red apple",
+    "category": "food"
+  },
+  {
+    "emoji": "🍐",
+    "pt": "pera",
+    "en": "pear",
+    "category": "food"
+  },
+  {
+    "emoji": "🍊",
+    "pt": "laranja",
+    "en": "tangerine",
+    "category": "food"
+  },
+  {
+    "emoji": "🍋",
+    "pt": "limão",
+    "en": "lemon",
+    "category": "food"
+  },
+  {
+    "emoji": "🍌",
+    "pt": "banana",
+    "en": "banana",
+    "category": "food"
+  },
+  {
+    "emoji": "🍉",
+    "pt": "melancia",
+    "en": "watermelon",
+    "category": "food"
+  },
+  {
+    "emoji": "🍇",
+    "pt": "uva",
+    "en": "grapes",
+    "category": "food"
+  },
+  {
+    "emoji": "🍓",
+    "pt": "morango",
+    "en": "strawberry",
+    "category": "food"
+  },
+  {
+    "emoji": "🫐",
+    "pt": "mirtilo",
+    "en": "blueberries",
+    "category": "food"
+  },
+  {
+    "emoji": "🍒",
+    "pt": "cereja",
+    "en": "cherries",
+    "category": "food"
+  },
+  {
+    "emoji": "🍑",
+    "pt": "pêssego",
+    "en": "peach",
+    "category": "food"
+  },
+  {
+    "emoji": "🥭",
+    "pt": "manga",
+    "en": "mango",
+    "category": "food"
+  },
+  {
+    "emoji": "🍍",
+    "pt": "abacaxi",
+    "en": "pineapple",
+    "category": "food"
+  },
+  {
+    "emoji": "🥥",
+    "pt": "coco",
+    "en": "coconut",
+    "category": "food"
+  },
+  {
+    "emoji": "🥝",
+    "pt": "kiwi",
+    "en": "kiwifruit",
+    "category": "food"
+  },
+  {
+    "emoji": "🍅",
+    "pt": "tomate",
+    "en": "tomato",
+    "category": "food"
+  },
+  {
+    "emoji": "🥑",
+    "pt": "abacate",
+    "en": "avocado",
+    "category": "food"
+  },
+  {
+    "emoji": "🍆",
+    "pt": "berinjela",
+    "en": "aubergine",
+    "category": "food"
+  },
+  {
+    "emoji": "🥔",
+    "pt": "batata",
+    "en": "potato",
+    "category": "food"
+  },
+  {
+    "emoji": "🥕",
+    "pt": "cenoura",
+    "en": "carrot",
+    "category": "food"
+  },
+  {
+    "emoji": "🌽",
+    "pt": "milho",
+    "en": "ear of maize",
+    "category": "food"
+  },
+  {
+    "emoji": "🌶️",
+    "pt": "pimenta",
+    "en": "hot pepper",
+    "category": "food"
+  },
+  {
+    "emoji": "🥒",
+    "pt": "pepino",
+    "en": "cucumber",
+    "category": "food"
+  },
+  {
+    "emoji": "🥬",
+    "pt": "alface",
+    "en": "leafy green",
+    "category": "food"
+  },
+  {
+    "emoji": "🥦",
+    "pt": "brócolis",
+    "en": "broccoli",
+    "category": "food"
+  },
+  {
+    "emoji": "🧄",
+    "pt": "alho",
+    "en": "garlic",
+    "category": "food"
+  },
+  {
+    "emoji": "🧅",
+    "pt": "cebola",
+    "en": "onion",
+    "category": "food"
+  },
+  {
+    "emoji": "🍄",
+    "pt": "cogumelo",
+    "en": "mushroom",
+    "category": "food"
+  },
+  {
+    "emoji": "🥜",
+    "pt": "amendoim",
+    "en": "peanuts",
+    "category": "food"
+  },
+  {
+    "emoji": "🍞",
+    "pt": "pão",
+    "en": "bread",
+    "category": "food"
+  },
+  {
+    "emoji": "🥐",
+    "pt": "croissant",
+    "en": "croissant",
+    "category": "food"
+  },
+  {
+    "emoji": "🥖",
+    "pt": "baguete",
+    "en": "baguette bread",
+    "category": "food"
+  },
+  {
+    "emoji": "🧀",
+    "pt": "queijo",
+    "en": "cheese wedge",
+    "category": "food"
+  },
+  {
+    "emoji": "🥚",
+    "pt": "ovo",
+    "en": "egg",
+    "category": "food"
+  },
+  {
+    "emoji": "🍳",
+    "pt": "ovo frito",
+    "en": "cooking",
+    "category": "food"
+  },
+  {
+    "emoji": "🥞",
+    "pt": "panqueca",
+    "en": "pancakes",
+    "category": "food"
+  },
+  {
+    "emoji": "🥓",
+    "pt": "bacon",
+    "en": "bacon",
+    "category": "food"
+  },
+  {
+    "emoji": "🥩",
+    "pt": "carne",
+    "en": "cut of meat",
+    "category": "food"
+  },
+  {
+    "emoji": "🍗",
+    "pt": "frango",
+    "en": "poultry leg",
+    "category": "food"
+  },
+  {
+    "emoji": "🍖",
+    "pt": "carne osso",
+    "en": "meat on bone",
+    "category": "food"
+  },
+  {
+    "emoji": "🌭",
+    "pt": "cachorro quente",
+    "en": "hot dog",
+    "category": "food"
+  },
+  {
+    "emoji": "🍔",
+    "pt": "hambúrguer",
+    "en": "hamburger",
+    "category": "food"
+  },
+  {
+    "emoji": "🍟",
+    "pt": "batata frita",
+    "en": "french fries",
+    "category": "food"
+  },
+  {
+    "emoji": "🍕",
+    "pt": "pizza",
+    "en": "slice of pizza",
+    "category": "food"
+  },
+  {
+    "emoji": "🥪",
+    "pt": "sanduíche",
+    "en": "sandwich",
+    "category": "food"
+  },
+  {
+    "emoji": "🌮",
+    "pt": "taco",
+    "en": "taco",
+    "category": "food"
+  },
+  {
+    "emoji": "🌯",
+    "pt": "burrito",
+    "en": "burrito",
+    "category": "food"
+  },
+  {
+    "emoji": "🥗",
+    "pt": "salada",
+    "en": "green salad",
+    "category": "food"
+  },
+  {
+    "emoji": "🍝",
+    "pt": "macarrão",
+    "en": "spaghetti",
+    "category": "food"
+  },
+  {
+    "emoji": "🍜",
+    "pt": "lámen",
+    "en": "steaming bowl",
+    "category": "food"
+  },
+  {
+    "emoji": "🍲",
+    "pt": "sopa",
+    "en": "pot of food",
+    "category": "food"
+  },
+  {
+    "emoji": "🍛",
+    "pt": "curry",
+    "en": "curry and rice",
+    "category": "food"
+  },
+  {
+    "emoji": "🍚",
+    "pt": "arroz",
+    "en": "cooked rice",
+    "category": "food"
+  },
+  {
+    "emoji": "🍣",
+    "pt": "sushi",
+    "en": "sushi",
+    "category": "food"
+  },
+  {
+    "emoji": "🍤",
+    "pt": "camarão",
+    "en": "fried shrimp",
+    "category": "food"
+  },
+  {
+    "emoji": "🍦",
+    "pt": "sorvete",
+    "en": "soft ice cream",
+    "category": "food"
+  },
+  {
+    "emoji": "🍨",
+    "pt": "sorvete taça",
+    "en": "ice cream",
+    "category": "food"
+  },
+  {
+    "emoji": "🍩",
+    "pt": "rosquinha",
+    "en": "doughnut",
+    "category": "food"
+  },
+  {
+    "emoji": "🍪",
+    "pt": "biscoito",
+    "en": "cookie",
+    "category": "food"
+  },
+  {
+    "emoji": "🎂",
+    "pt": "bolo aniversário",
+    "en": "birthday cake",
+    "category": "food"
+  },
+  {
+    "emoji": "🍰",
+    "pt": "fatia bolo",
+    "en": "shortcake",
+    "category": "food"
+  },
+  {
+    "emoji": "🍫",
+    "pt": "chocolate",
+    "en": "chocolate bar",
+    "category": "food"
+  },
+  {
+    "emoji": "🍬",
+    "pt": "bala",
+    "en": "candy",
+    "category": "food"
+  },
+  {
+    "emoji": "🍭",
+    "pt": "pirulito",
+    "en": "lollipop",
+    "category": "food"
+  },
+  {
+    "emoji": "🍿",
+    "pt": "pipoca",
+    "en": "popcorn",
+    "category": "food"
+  },
+  {
+    "emoji": "☕",
+    "pt": "café",
+    "en": "hot beverage",
+    "category": "food"
+  },
+  {
+    "emoji": "🍵",
+    "pt": "chá",
+    "en": "teacup without handle",
+    "category": "food"
+  },
+  {
+    "emoji": "🧉",
+    "pt": "chimarrão mate",
+    "en": "mate drink",
+    "category": "food"
+  },
+  {
+    "emoji": "🥛",
+    "pt": "leite",
+    "en": "glass of milk",
+    "category": "food"
+  },
+  {
+    "emoji": "🧃",
+    "pt": "suco",
+    "en": "beverage box",
+    "category": "food"
+  },
+  {
+    "emoji": "🥤",
+    "pt": "refrigerante",
+    "en": "cup with straw",
+    "category": "food"
+  },
+  {
+    "emoji": "🍺",
+    "pt": "cerveja",
+    "en": "beer mug",
+    "category": "food"
+  },
+  {
+    "emoji": "🍷",
+    "pt": "vinho",
+    "en": "wine glass",
+    "category": "food"
+  },
+  {
+    "emoji": "🥂",
+    "pt": "brinde",
+    "en": "clinking glasses",
+    "category": "food"
+  },
+  {
+    "emoji": "🍴",
+    "pt": "garfo faca",
+    "en": "fork and knife",
+    "category": "food"
+  },
+  {
+    "emoji": "🥄",
+    "pt": "colher",
+    "en": "spoon",
+    "category": "food"
+  },
+  {
+    "emoji": "🚗",
+    "pt": "carro",
+    "en": "automobile",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚕",
+    "pt": "táxi",
+    "en": "taxi",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚙",
+    "pt": "utilitário",
+    "en": "recreational vehicle",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚌",
+    "pt": "ônibus",
+    "en": "bus",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚎",
+    "pt": "trólebus",
+    "en": "trolleybus",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏎️",
+    "pt": "carro corrida",
+    "en": "racing car",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚓",
+    "pt": "viatura",
+    "en": "police car",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚑",
+    "pt": "ambulância",
+    "en": "ambulance",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚒",
+    "pt": "bombeiros",
+    "en": "fire engine",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚚",
+    "pt": "caminhão",
+    "en": "delivery truck",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚜",
+    "pt": "trator",
+    "en": "tractor",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏍️",
+    "pt": "motocicleta",
+    "en": "racing motorcycle",
+    "category": "travel"
+  },
+  {
+    "emoji": "🛵",
+    "pt": "moto",
+    "en": "motor scooter",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚲",
+    "pt": "bicicleta",
+    "en": "bicycle",
+    "category": "travel"
+  },
+  {
+    "emoji": "🛴",
+    "pt": "patinete",
+    "en": "scooter",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚂",
+    "pt": "locomotiva",
+    "en": "steam locomotive",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚆",
+    "pt": "trem",
+    "en": "train",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚇",
+    "pt": "metrô",
+    "en": "metro",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚉",
+    "pt": "estação",
+    "en": "station",
+    "category": "travel"
+  },
+  {
+    "emoji": "✈️",
+    "pt": "avião",
+    "en": "airplane",
+    "category": "travel"
+  },
+  {
+    "emoji": "🛫",
+    "pt": "decolagem",
+    "en": "airplane departure",
+    "category": "travel"
+  },
+  {
+    "emoji": "🛬",
+    "pt": "pouso",
+    "en": "airplane arriving",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚁",
+    "pt": "helicóptero",
+    "en": "helicopter",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚀",
+    "pt": "foguete",
+    "en": "rocket",
+    "category": "travel"
+  },
+  {
+    "emoji": "🛸",
+    "pt": "disco voador",
+    "en": "flying saucer",
+    "category": "travel"
+  },
+  {
+    "emoji": "⛵",
+    "pt": "veleiro",
+    "en": "sailboat",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚤",
+    "pt": "lancha",
+    "en": "speedboat",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚢",
+    "pt": "navio",
+    "en": "ship",
+    "category": "travel"
+  },
+  {
+    "emoji": "⚓",
+    "pt": "âncora",
+    "en": "anchor",
+    "category": "travel"
+  },
+  {
+    "emoji": "⛽",
+    "pt": "combustível",
+    "en": "fuel pump",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚦",
+    "pt": "semáforo",
+    "en": "vertical traffic light",
+    "category": "travel"
+  },
+  {
+    "emoji": "🚧",
+    "pt": "obras",
+    "en": "construction sign",
+    "category": "travel"
+  },
+  {
+    "emoji": "🗺️",
+    "pt": "mapa",
+    "en": "world map",
+    "category": "travel"
+  },
+  {
+    "emoji": "🧭",
+    "pt": "bússola",
+    "en": "compass",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏔️",
+    "pt": "montanha",
+    "en": "snow capped mountain",
+    "category": "travel"
+  },
+  {
+    "emoji": "⛰️",
+    "pt": "monte",
+    "en": "mountain",
+    "category": "travel"
+  },
+  {
+    "emoji": "🌋",
+    "pt": "vulcão",
+    "en": "volcano",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏕️",
+    "pt": "acampamento",
+    "en": "camping",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏖️",
+    "pt": "praia",
+    "en": "beach with umbrella",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏝️",
+    "pt": "ilha",
+    "en": "desert island",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏜️",
+    "pt": "deserto",
+    "en": "desert",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏠",
+    "pt": "casa",
+    "en": "house building",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏡",
+    "pt": "casa jardim",
+    "en": "house with garden",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏢",
+    "pt": "escritório",
+    "en": "office building",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏥",
+    "pt": "hospital",
+    "en": "hospital",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏫",
+    "pt": "escola",
+    "en": "school",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏛️",
+    "pt": "prédio clássico",
+    "en": "classical building",
+    "category": "travel"
+  },
+  {
+    "emoji": "🏰",
+    "pt": "castelo",
+    "en": "european castle",
+    "category": "travel"
+  },
+  {
+    "emoji": "⛪",
+    "pt": "igreja",
+    "en": "church",
+    "category": "travel"
+  },
+  {
+    "emoji": "🕌",
+    "pt": "mesquita",
+    "en": "mosque",
+    "category": "travel"
+  },
+  {
+    "emoji": "🗼",
+    "pt": "torre",
+    "en": "tokyo tower",
+    "category": "travel"
+  },
+  {
+    "emoji": "🌃",
+    "pt": "noite cidade",
+    "en": "night with stars",
+    "category": "travel"
+  },
+  {
+    "emoji": "🌆",
+    "pt": "cidade entardecer",
+    "en": "cityscape at dusk",
+    "category": "travel"
+  },
+  {
+    "emoji": "🌅",
+    "pt": "nascer sol",
+    "en": "sunrise",
+    "category": "travel"
+  },
+  {
+    "emoji": "🌄",
+    "pt": "amanhecer montanha",
+    "en": "sunrise over mountains",
+    "category": "travel"
+  },
+  {
+    "emoji": "🌉",
+    "pt": "ponte noite",
+    "en": "bridge at night",
+    "category": "travel"
+  },
+  {
+    "emoji": "⚽",
+    "pt": "futebol",
+    "en": "soccer ball",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏀",
+    "pt": "basquete",
+    "en": "basketball and hoop",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏈",
+    "pt": "futebol americano",
+    "en": "american football",
+    "category": "activity"
+  },
+  {
+    "emoji": "⚾",
+    "pt": "beisebol",
+    "en": "baseball",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎾",
+    "pt": "tênis",
+    "en": "tennis racquet and ball",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏐",
+    "pt": "vôlei",
+    "en": "volleyball",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏉",
+    "pt": "rúgbi",
+    "en": "rugby football",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎱",
+    "pt": "bilhar",
+    "en": "billiards",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏓",
+    "pt": "pingue pongue",
+    "en": "table tennis paddle and ball",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏸",
+    "pt": "badminton",
+    "en": "badminton racquet and shuttlecock",
+    "category": "activity"
+  },
+  {
+    "emoji": "🥊",
+    "pt": "boxe",
+    "en": "boxing glove",
+    "category": "activity"
+  },
+  {
+    "emoji": "🥋",
+    "pt": "artes marciais",
+    "en": "martial arts uniform",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎯",
+    "pt": "alvo",
+    "en": "direct hit",
+    "category": "activity"
+  },
+  {
+    "emoji": "⛳",
+    "pt": "golfe",
+    "en": "flag in hole",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏹",
+    "pt": "arco flecha",
+    "en": "bow and arrow",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎣",
+    "pt": "pesca",
+    "en": "fishing pole and fish",
+    "category": "activity"
+  },
+  {
+    "emoji": "🤿",
+    "pt": "mergulho",
+    "en": "diving mask",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎿",
+    "pt": "esqui",
+    "en": "ski and ski boot",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏆",
+    "pt": "troféu",
+    "en": "trophy",
+    "category": "activity"
+  },
+  {
+    "emoji": "🥇",
+    "pt": "medalha ouro",
+    "en": "first place medal",
+    "category": "activity"
+  },
+  {
+    "emoji": "🥈",
+    "pt": "medalha prata",
+    "en": "second place medal",
+    "category": "activity"
+  },
+  {
+    "emoji": "🥉",
+    "pt": "medalha bronze",
+    "en": "third place medal",
+    "category": "activity"
+  },
+  {
+    "emoji": "🏅",
+    "pt": "medalha",
+    "en": "sports medal",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎮",
+    "pt": "videogame",
+    "en": "video game",
+    "category": "activity"
+  },
+  {
+    "emoji": "🕹️",
+    "pt": "controle jogo",
+    "en": "joystick",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎲",
+    "pt": "dado",
+    "en": "game die",
+    "category": "activity"
+  },
+  {
+    "emoji": "♟️",
+    "pt": "xadrez",
+    "en": "black chess pawn",
+    "category": "activity"
+  },
+  {
+    "emoji": "🧩",
+    "pt": "quebra cabeça",
+    "en": "jigsaw puzzle piece",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎨",
+    "pt": "arte pintura",
+    "en": "artist palette",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎭",
+    "pt": "teatro",
+    "en": "performing arts",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎬",
+    "pt": "cinema",
+    "en": "clapper board",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎤",
+    "pt": "microfone",
+    "en": "microphone",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎧",
+    "pt": "fone ouvido",
+    "en": "headphone",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎼",
+    "pt": "partitura",
+    "en": "musical score",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎹",
+    "pt": "piano",
+    "en": "musical keyboard",
+    "category": "activity"
+  },
+  {
+    "emoji": "🥁",
+    "pt": "tambor",
+    "en": "drum with drumsticks",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎷",
+    "pt": "saxofone",
+    "en": "saxophone",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎺",
+    "pt": "trompete",
+    "en": "trumpet",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎸",
+    "pt": "guitarra",
+    "en": "guitar",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎻",
+    "pt": "violino",
+    "en": "violin",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎪",
+    "pt": "circo",
+    "en": "circus tent",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎉",
+    "pt": "festa confete",
+    "en": "party popper",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎊",
+    "pt": "confete",
+    "en": "confetti ball",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎈",
+    "pt": "balão",
+    "en": "balloon",
+    "category": "activity"
+  },
+  {
+    "emoji": "🎁",
+    "pt": "presente",
+    "en": "wrapped present",
+    "category": "activity"
+  },
+  {
+    "emoji": "⌚",
+    "pt": "relógio",
+    "en": "watch",
+    "category": "objects"
+  },
+  {
+    "emoji": "📱",
+    "pt": "celular smartphone",
+    "en": "mobile phone",
+    "category": "objects"
+  },
+  {
+    "emoji": "☎️",
+    "pt": "telefone",
+    "en": "black telephone",
+    "category": "objects"
+  },
+  {
+    "emoji": "💻",
+    "pt": "notebook computador",
+    "en": "personal computer",
+    "category": "objects"
+  },
+  {
+    "emoji": "🖥️",
+    "pt": "computador desktop",
+    "en": "desktop computer",
+    "category": "objects"
+  },
+  {
+    "emoji": "⌨️",
+    "pt": "teclado",
+    "en": "keyboard",
+    "category": "objects"
+  },
+  {
+    "emoji": "🖱️",
+    "pt": "mouse",
+    "en": "three button mouse",
+    "category": "objects"
+  },
+  {
+    "emoji": "🖨️",
+    "pt": "impressora",
+    "en": "printer",
+    "category": "objects"
+  },
+  {
+    "emoji": "💾",
+    "pt": "disquete",
+    "en": "floppy disk",
+    "category": "objects"
+  },
+  {
+    "emoji": "💿",
+    "pt": "cd",
+    "en": "optical disc",
+    "category": "objects"
+  },
+  {
+    "emoji": "📀",
+    "pt": "dvd",
+    "en": "dvd",
+    "category": "objects"
+  },
+  {
+    "emoji": "📷",
+    "pt": "câmera",
+    "en": "camera",
+    "category": "objects"
+  },
+  {
+    "emoji": "📸",
+    "pt": "foto flash",
+    "en": "camera with flash",
+    "category": "objects"
+  },
+  {
+    "emoji": "📹",
+    "pt": "filmadora",
+    "en": "video camera",
+    "category": "objects"
+  },
+  {
+    "emoji": "📺",
+    "pt": "televisão",
+    "en": "television",
+    "category": "objects"
+  },
+  {
+    "emoji": "📻",
+    "pt": "rádio",
+    "en": "radio",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔋",
+    "pt": "bateria",
+    "en": "battery",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔌",
+    "pt": "tomada",
+    "en": "electric plug",
+    "category": "objects"
+  },
+  {
+    "emoji": "💡",
+    "pt": "lâmpada ideia",
+    "en": "electric light bulb",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔦",
+    "pt": "lanterna",
+    "en": "electric torch",
+    "category": "objects"
+  },
+  {
+    "emoji": "🕯️",
+    "pt": "vela",
+    "en": "candle",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧯",
+    "pt": "extintor",
+    "en": "fire extinguisher",
+    "category": "objects"
+  },
+  {
+    "emoji": "💸",
+    "pt": "dinheiro voando",
+    "en": "money with wings",
+    "category": "objects"
+  },
+  {
+    "emoji": "💵",
+    "pt": "dólar",
+    "en": "banknote with dollar sign",
+    "category": "objects"
+  },
+  {
+    "emoji": "💰",
+    "pt": "dinheiro",
+    "en": "money bag",
+    "category": "objects"
+  },
+  {
+    "emoji": "💳",
+    "pt": "cartão crédito",
+    "en": "credit card",
+    "category": "objects"
+  },
+  {
+    "emoji": "💎",
+    "pt": "diamante",
+    "en": "gem stone",
+    "category": "objects"
+  },
+  {
+    "emoji": "⚖️",
+    "pt": "balança",
+    "en": "scales",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔧",
+    "pt": "chave ferramenta",
+    "en": "wrench",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔨",
+    "pt": "martelo",
+    "en": "hammer",
+    "category": "objects"
+  },
+  {
+    "emoji": "⚙️",
+    "pt": "engrenagem configuração",
+    "en": "gear",
+    "category": "objects"
+  },
+  {
+    "emoji": "🛠️",
+    "pt": "ferramentas",
+    "en": "hammer and wrench",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧰",
+    "pt": "caixa ferramentas",
+    "en": "toolbox",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧲",
+    "pt": "ímã",
+    "en": "magnet",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔬",
+    "pt": "microscópio",
+    "en": "microscope",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔭",
+    "pt": "telescópio",
+    "en": "telescope",
+    "category": "objects"
+  },
+  {
+    "emoji": "💊",
+    "pt": "remédio",
+    "en": "pill",
+    "category": "objects"
+  },
+  {
+    "emoji": "💉",
+    "pt": "seringa",
+    "en": "syringe",
+    "category": "objects"
+  },
+  {
+    "emoji": "🩹",
+    "pt": "curativo",
+    "en": "adhesive bandage",
+    "category": "objects"
+  },
+  {
+    "emoji": "🩺",
+    "pt": "estetoscópio",
+    "en": "stethoscope",
+    "category": "objects"
+  },
+  {
+    "emoji": "🚪",
+    "pt": "porta",
+    "en": "door",
+    "category": "objects"
+  },
+  {
+    "emoji": "🛏️",
+    "pt": "cama",
+    "en": "bed",
+    "category": "objects"
+  },
+  {
+    "emoji": "🪑",
+    "pt": "cadeira",
+    "en": "chair",
+    "category": "objects"
+  },
+  {
+    "emoji": "🛋️",
+    "pt": "sofá",
+    "en": "couch and lamp",
+    "category": "objects"
+  },
+  {
+    "emoji": "🚽",
+    "pt": "vaso sanitário",
+    "en": "toilet",
+    "category": "objects"
+  },
+  {
+    "emoji": "🚿",
+    "pt": "chuveiro",
+    "en": "shower",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧴",
+    "pt": "frasco",
+    "en": "lotion bottle",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧹",
+    "pt": "vassoura",
+    "en": "broom",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧺",
+    "pt": "cesto",
+    "en": "basket",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧻",
+    "pt": "papel higiênico",
+    "en": "roll of paper",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧼",
+    "pt": "sabão",
+    "en": "bar of soap",
+    "category": "objects"
+  },
+  {
+    "emoji": "🪥",
+    "pt": "escova dentes",
+    "en": "toothbrush",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧽",
+    "pt": "esponja",
+    "en": "sponge",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔑",
+    "pt": "chave",
+    "en": "key",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔒",
+    "pt": "cadeado fechado",
+    "en": "lock",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔓",
+    "pt": "cadeado aberto",
+    "en": "open lock",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔐",
+    "pt": "cadeado chave",
+    "en": "closed lock with key",
+    "category": "objects"
+  },
+  {
+    "emoji": "📚",
+    "pt": "livros",
+    "en": "books",
+    "category": "objects"
+  },
+  {
+    "emoji": "📖",
+    "pt": "livro aberto",
+    "en": "open book",
+    "category": "objects"
+  },
+  {
+    "emoji": "📕",
+    "pt": "livro vermelho",
+    "en": "closed book",
+    "category": "objects"
+  },
+  {
+    "emoji": "📗",
+    "pt": "livro verde",
+    "en": "green book",
+    "category": "objects"
+  },
+  {
+    "emoji": "📘",
+    "pt": "livro azul",
+    "en": "blue book",
+    "category": "objects"
+  },
+  {
+    "emoji": "📙",
+    "pt": "livro laranja",
+    "en": "orange book",
+    "category": "objects"
+  },
+  {
+    "emoji": "📝",
+    "pt": "anotação",
+    "en": "memo",
+    "category": "objects"
+  },
+  {
+    "emoji": "✏️",
+    "pt": "lápis",
+    "en": "pencil",
+    "category": "objects"
+  },
+  {
+    "emoji": "🖊️",
+    "pt": "caneta",
+    "en": "lower left ballpoint pen",
+    "category": "objects"
+  },
+  {
+    "emoji": "📁",
+    "pt": "pasta",
+    "en": "file folder",
+    "category": "objects"
+  },
+  {
+    "emoji": "📂",
+    "pt": "pasta aberta",
+    "en": "open file folder",
+    "category": "objects"
+  },
+  {
+    "emoji": "📄",
+    "pt": "documento",
+    "en": "page facing up",
+    "category": "objects"
+  },
+  {
+    "emoji": "📃",
+    "pt": "página",
+    "en": "page with curl",
+    "category": "objects"
+  },
+  {
+    "emoji": "📋",
+    "pt": "prancheta",
+    "en": "clipboard",
+    "category": "objects"
+  },
+  {
+    "emoji": "📌",
+    "pt": "alfinete",
+    "en": "pushpin",
+    "category": "objects"
+  },
+  {
+    "emoji": "📎",
+    "pt": "clipe",
+    "en": "paperclip",
+    "category": "objects"
+  },
+  {
+    "emoji": "✂️",
+    "pt": "tesoura",
+    "en": "black scissors",
+    "category": "objects"
+  },
+  {
+    "emoji": "📅",
+    "pt": "calendário",
+    "en": "calendar",
+    "category": "objects"
+  },
+  {
+    "emoji": "📆",
+    "pt": "calendário data",
+    "en": "tear-off calendar",
+    "category": "objects"
+  },
+  {
+    "emoji": "📊",
+    "pt": "gráfico barras",
+    "en": "bar chart",
+    "category": "objects"
+  },
+  {
+    "emoji": "📈",
+    "pt": "gráfico crescente",
+    "en": "chart with upwards trend",
+    "category": "objects"
+  },
+  {
+    "emoji": "📉",
+    "pt": "gráfico decrescente",
+    "en": "chart with downwards trend",
+    "category": "objects"
+  },
+  {
+    "emoji": "📦",
+    "pt": "caixa pacote",
+    "en": "package",
+    "category": "objects"
+  },
+  {
+    "emoji": "✉️",
+    "pt": "envelope",
+    "en": "envelope",
+    "category": "objects"
+  },
+  {
+    "emoji": "📧",
+    "pt": "email",
+    "en": "e-mail symbol",
+    "category": "objects"
+  },
+  {
+    "emoji": "📬",
+    "pt": "caixa correio",
+    "en": "open mailbox with raised flag",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔍",
+    "pt": "lupa pesquisa",
+    "en": "left-pointing magnifying glass",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔎",
+    "pt": "lupa direita",
+    "en": "right-pointing magnifying glass",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔔",
+    "pt": "sino notificação",
+    "en": "bell",
+    "category": "objects"
+  },
+  {
+    "emoji": "🔕",
+    "pt": "sino silencioso",
+    "en": "bell with cancellation stroke",
+    "category": "objects"
+  },
+  {
+    "emoji": "⏰",
+    "pt": "despertador",
+    "en": "alarm clock",
+    "category": "objects"
+  },
+  {
+    "emoji": "⏳",
+    "pt": "ampulheta",
+    "en": "hourglass with flowing sand",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧸",
+    "pt": "urso pelúcia",
+    "en": "teddy bear",
+    "category": "objects"
+  },
+  {
+    "emoji": "🪞",
+    "pt": "espelho",
+    "en": "mirror",
+    "category": "objects"
+  },
+  {
+    "emoji": "🪟",
+    "pt": "janela",
+    "en": "window",
+    "category": "objects"
+  },
+  {
+    "emoji": "👓",
+    "pt": "óculos",
+    "en": "eyeglasses",
+    "category": "objects"
+  },
+  {
+    "emoji": "🕶️",
+    "pt": "óculos sol",
+    "en": "dark sunglasses",
+    "category": "objects"
+  },
+  {
+    "emoji": "👕",
+    "pt": "camiseta",
+    "en": "t-shirt",
+    "category": "objects"
+  },
+  {
+    "emoji": "👖",
+    "pt": "calça",
+    "en": "jeans",
+    "category": "objects"
+  },
+  {
+    "emoji": "👗",
+    "pt": "vestido",
+    "en": "dress",
+    "category": "objects"
+  },
+  {
+    "emoji": "👟",
+    "pt": "tênis sapato",
+    "en": "athletic shoe",
+    "category": "objects"
+  },
+  {
+    "emoji": "🎒",
+    "pt": "mochila",
+    "en": "school satchel",
+    "category": "objects"
+  },
+  {
+    "emoji": "🧳",
+    "pt": "mala",
+    "en": "luggage",
+    "category": "objects"
+  },
+  {
+    "emoji": "❤️",
+    "pt": "coração vermelho amor",
+    "en": "heart red love",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🧡",
+    "pt": "coração laranja",
+    "en": "orange heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💛",
+    "pt": "coração amarelo",
+    "en": "yellow heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💚",
+    "pt": "coração verde",
+    "en": "green heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💙",
+    "pt": "coração azul",
+    "en": "blue heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💜",
+    "pt": "coração roxo",
+    "en": "purple heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🖤",
+    "pt": "coração preto",
+    "en": "black heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🤍",
+    "pt": "coração branco",
+    "en": "white heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🤎",
+    "pt": "coração marrom",
+    "en": "brown heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💔",
+    "pt": "coração partido",
+    "en": "broken heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "❤️‍🔥",
+    "pt": "coração fogo",
+    "en": "heart on fire",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💕",
+    "pt": "dois corações",
+    "en": "two hearts",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💞",
+    "pt": "corações girando",
+    "en": "revolving hearts",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💓",
+    "pt": "coração batendo",
+    "en": "beating heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💗",
+    "pt": "coração crescendo",
+    "en": "growing heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💖",
+    "pt": "coração brilhante",
+    "en": "sparkling heart",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💘",
+    "pt": "coração flecha",
+    "en": "heart with arrow",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💝",
+    "pt": "coração presente",
+    "en": "heart with ribbon",
+    "category": "symbols"
+  },
+  {
+    "emoji": "💯",
+    "pt": "cem pontos",
+    "en": "hundred points symbol",
+    "category": "symbols"
+  },
+  {
+    "emoji": "✅",
+    "pt": "confirmado certo",
+    "en": "white heavy check mark",
+    "category": "symbols"
+  },
+  {
+    "emoji": "❌",
+    "pt": "erro cruz",
+    "en": "cross mark",
+    "category": "symbols"
+  },
+  {
+    "emoji": "❎",
+    "pt": "cruz quadrado",
+    "en": "negative squared cross mark",
+    "category": "symbols"
+  },
+  {
+    "emoji": "✔️",
+    "pt": "correto",
+    "en": "heavy check mark",
+    "category": "symbols"
+  },
+  {
+    "emoji": "☑️",
+    "pt": "marcado",
+    "en": "ballot box with check",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⚠️",
+    "pt": "aviso atenção",
+    "en": "warning sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⛔",
+    "pt": "proibido",
+    "en": "no entry",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🚫",
+    "pt": "proibição",
+    "en": "no entry sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "❗",
+    "pt": "exclamação",
+    "en": "heavy exclamation mark symbol",
+    "category": "symbols"
+  },
+  {
+    "emoji": "❓",
+    "pt": "interrogação",
+    "en": "black question mark ornament",
+    "category": "symbols"
+  },
+  {
+    "emoji": "‼️",
+    "pt": "dupla exclamação",
+    "en": "double exclamation mark",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⁉️",
+    "pt": "exclamação interrogação",
+    "en": "exclamation question mark",
+    "category": "symbols"
+  },
+  {
+    "emoji": "➕",
+    "pt": "mais",
+    "en": "heavy plus sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "➖",
+    "pt": "menos",
+    "en": "heavy minus sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "✖️",
+    "pt": "multiplicação",
+    "en": "heavy multiplication x",
+    "category": "symbols"
+  },
+  {
+    "emoji": "➗",
+    "pt": "divisão",
+    "en": "heavy division sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "♻️",
+    "pt": "reciclagem",
+    "en": "black universal recycling symbol",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔄",
+    "pt": "atualizar",
+    "en": "anticlockwise downwards and upwards open circle arrows",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔁",
+    "pt": "repetir",
+    "en": "clockwise rightwards and leftwards open circle arrows",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔀",
+    "pt": "aleatório",
+    "en": "twisted rightwards arrows",
+    "category": "symbols"
+  },
+  {
+    "emoji": "▶️",
+    "pt": "reproduzir",
+    "en": "black right-pointing triangle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⏸️",
+    "pt": "pausar",
+    "en": "double vertical bar",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⏹️",
+    "pt": "parar",
+    "en": "black square for stop",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⏭️",
+    "pt": "próximo",
+    "en": "black right-pointing double triangle with vertical bar",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⏮️",
+    "pt": "anterior",
+    "en": "black left-pointing double triangle with vertical bar",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔊",
+    "pt": "volume alto",
+    "en": "speaker with three sound waves",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔇",
+    "pt": "mudo",
+    "en": "speaker with cancellation stroke",
+    "category": "symbols"
+  },
+  {
+    "emoji": "➡️",
+    "pt": "seta direita",
+    "en": "black rightwards arrow",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⬅️",
+    "pt": "seta esquerda",
+    "en": "leftwards black arrow",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⬆️",
+    "pt": "seta cima",
+    "en": "upwards black arrow",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⬇️",
+    "pt": "seta baixo",
+    "en": "downwards black arrow",
+    "category": "symbols"
+  },
+  {
+    "emoji": "↗️",
+    "pt": "seta diagonal",
+    "en": "north east arrow",
+    "category": "symbols"
+  },
+  {
+    "emoji": "↩️",
+    "pt": "retornar",
+    "en": "leftwards arrow with hook",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔴",
+    "pt": "círculo vermelho",
+    "en": "large red circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟠",
+    "pt": "círculo laranja",
+    "en": "large orange circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟡",
+    "pt": "círculo amarelo",
+    "en": "large yellow circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟢",
+    "pt": "círculo verde",
+    "en": "large green circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔵",
+    "pt": "círculo azul",
+    "en": "large blue circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟣",
+    "pt": "círculo roxo",
+    "en": "large purple circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⚫",
+    "pt": "círculo preto",
+    "en": "medium black circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "⚪",
+    "pt": "círculo branco",
+    "en": "medium white circle",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟦",
+    "pt": "quadrado azul",
+    "en": "large blue square",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟩",
+    "pt": "quadrado verde",
+    "en": "large green square",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🟥",
+    "pt": "quadrado vermelho",
+    "en": "large red square",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔶",
+    "pt": "losango laranja",
+    "en": "large orange diamond",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🔷",
+    "pt": "losango azul",
+    "en": "large blue diamond",
+    "category": "symbols"
+  },
+  {
+    "emoji": "☮️",
+    "pt": "paz",
+    "en": "peace symbol",
+    "category": "symbols"
+  },
+  {
+    "emoji": "✝️",
+    "pt": "cruz cristã",
+    "en": "latin cross",
+    "category": "symbols"
+  },
+  {
+    "emoji": "☪️",
+    "pt": "lua estrela",
+    "en": "star and crescent",
+    "category": "symbols"
+  },
+  {
+    "emoji": "✡️",
+    "pt": "estrela davi",
+    "en": "star of david",
+    "category": "symbols"
+  },
+  {
+    "emoji": "♾️",
+    "pt": "infinito",
+    "en": "permanent paper sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "™️",
+    "pt": "marca comercial",
+    "en": "trade mark sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "©️",
+    "pt": "direitos autorais",
+    "en": "copyright sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "®️",
+    "pt": "marca registrada",
+    "en": "registered sign",
+    "category": "symbols"
+  },
+  {
+    "emoji": "🇧🇷",
+    "pt": "Brasil",
+    "en": "brazil",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇵🇹",
+    "pt": "Portugal",
+    "en": "portugal",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇺🇸",
+    "pt": "Estados Unidos",
+    "en": "united states usa",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇬🇧",
+    "pt": "Reino Unido",
+    "en": "united kingdom uk",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇦🇷",
+    "pt": "Argentina",
+    "en": "argentina",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇺🇾",
+    "pt": "Uruguai",
+    "en": "uruguay",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇵🇾",
+    "pt": "Paraguai",
+    "en": "paraguay",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇨🇱",
+    "pt": "Chile",
+    "en": "chile",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇧🇴",
+    "pt": "Bolívia",
+    "en": "bolivia",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇵🇪",
+    "pt": "Peru",
+    "en": "peru",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇨🇴",
+    "pt": "Colômbia",
+    "en": "colombia",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇻🇪",
+    "pt": "Venezuela",
+    "en": "venezuela",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇲🇽",
+    "pt": "México",
+    "en": "mexico",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇨🇦",
+    "pt": "Canadá",
+    "en": "canada",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇫🇷",
+    "pt": "França",
+    "en": "france",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇩🇪",
+    "pt": "Alemanha",
+    "en": "germany",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇮🇹",
+    "pt": "Itália",
+    "en": "italy",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇪🇸",
+    "pt": "Espanha",
+    "en": "spain",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇯🇵",
+    "pt": "Japão",
+    "en": "japan",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇨🇳",
+    "pt": "China",
+    "en": "china",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇮🇳",
+    "pt": "Índia",
+    "en": "india",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇦🇺",
+    "pt": "Austrália",
+    "en": "australia",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇿🇦",
+    "pt": "África do Sul",
+    "en": "south africa",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇺🇦",
+    "pt": "Ucrânia",
+    "en": "ukraine",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇷🇺",
+    "pt": "Rússia",
+    "en": "russia",
+    "category": "flags"
+  },
+  {
+    "emoji": "🇪🇺",
+    "pt": "União Europeia",
+    "en": "european union",
+    "category": "flags"
+  },
+  {
+    "emoji": "🏳️",
+    "pt": "bandeira branca",
+    "en": "waving white flag",
+    "category": "flags"
+  },
+  {
+    "emoji": "🏴",
+    "pt": "bandeira preta",
+    "en": "waving black flag",
+    "category": "flags"
+  },
+  {
+    "emoji": "🏁",
+    "pt": "bandeira quadriculada",
+    "en": "chequered flag",
+    "category": "flags"
+  },
+  {
+    "emoji": "🚩",
+    "pt": "bandeira triangular",
+    "en": "triangular flag on post",
+    "category": "flags"
+  },
+  {
+    "emoji": "🏳️‍🌈",
+    "pt": "bandeira arco íris",
+    "en": "rainbow flag",
+    "category": "flags"
+  },
+  {
+    "emoji": "🏳️‍⚧️",
+    "pt": "bandeira transgênero",
+    "en": "transgender flag",
+    "category": "flags"
+  },
+  {
+    "emoji": "👋🏻",
+    "pt": "aceno mão pele clara",
+    "en": "waving hand sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👋🏼",
+    "pt": "aceno mão pele média clara",
+    "en": "waving hand sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👋🏽",
+    "pt": "aceno mão pele média",
+    "en": "waving hand sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👋🏾",
+    "pt": "aceno mão pele média escura",
+    "en": "waving hand sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👋🏿",
+    "pt": "aceno mão pele escura",
+    "en": "waving hand sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤚🏻",
+    "pt": "dorso mão pele clara",
+    "en": "raised back of hand light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤚🏼",
+    "pt": "dorso mão pele média clara",
+    "en": "raised back of hand medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤚🏽",
+    "pt": "dorso mão pele média",
+    "en": "raised back of hand medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤚🏾",
+    "pt": "dorso mão pele média escura",
+    "en": "raised back of hand medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤚🏿",
+    "pt": "dorso mão pele escura",
+    "en": "raised back of hand dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✋🏻",
+    "pt": "mão levantada pele clara",
+    "en": "raised hand light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✋🏼",
+    "pt": "mão levantada pele média clara",
+    "en": "raised hand medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✋🏽",
+    "pt": "mão levantada pele média",
+    "en": "raised hand medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✋🏾",
+    "pt": "mão levantada pele média escura",
+    "en": "raised hand medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✋🏿",
+    "pt": "mão levantada pele escura",
+    "en": "raised hand dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👌🏻",
+    "pt": "ok pele clara",
+    "en": "ok hand sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👌🏼",
+    "pt": "ok pele média clara",
+    "en": "ok hand sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👌🏽",
+    "pt": "ok pele média",
+    "en": "ok hand sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👌🏾",
+    "pt": "ok pele média escura",
+    "en": "ok hand sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👌🏿",
+    "pt": "ok pele escura",
+    "en": "ok hand sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤌🏻",
+    "pt": "dedos juntos pele clara",
+    "en": "pinched fingers light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤌🏼",
+    "pt": "dedos juntos pele média clara",
+    "en": "pinched fingers medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤌🏽",
+    "pt": "dedos juntos pele média",
+    "en": "pinched fingers medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤌🏾",
+    "pt": "dedos juntos pele média escura",
+    "en": "pinched fingers medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤌🏿",
+    "pt": "dedos juntos pele escura",
+    "en": "pinched fingers dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤏🏻",
+    "pt": "pitada pele clara",
+    "en": "pinching hand light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤏🏼",
+    "pt": "pitada pele média clara",
+    "en": "pinching hand medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤏🏽",
+    "pt": "pitada pele média",
+    "en": "pinching hand medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤏🏾",
+    "pt": "pitada pele média escura",
+    "en": "pinching hand medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤏🏿",
+    "pt": "pitada pele escura",
+    "en": "pinching hand dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤞🏻",
+    "pt": "dedos cruzados pele clara",
+    "en": "hand with index and middle fingers crossed light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤞🏼",
+    "pt": "dedos cruzados pele média clara",
+    "en": "hand with index and middle fingers crossed medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤞🏽",
+    "pt": "dedos cruzados pele média",
+    "en": "hand with index and middle fingers crossed medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤞🏾",
+    "pt": "dedos cruzados pele média escura",
+    "en": "hand with index and middle fingers crossed medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤞🏿",
+    "pt": "dedos cruzados pele escura",
+    "en": "hand with index and middle fingers crossed dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤟🏻",
+    "pt": "amo você pele clara",
+    "en": "i love you hand sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤟🏼",
+    "pt": "amo você pele média clara",
+    "en": "i love you hand sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤟🏽",
+    "pt": "amo você pele média",
+    "en": "i love you hand sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤟🏾",
+    "pt": "amo você pele média escura",
+    "en": "i love you hand sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤟🏿",
+    "pt": "amo você pele escura",
+    "en": "i love you hand sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤘🏻",
+    "pt": "rock pele clara",
+    "en": "sign of the horns light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤘🏼",
+    "pt": "rock pele média clara",
+    "en": "sign of the horns medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤘🏽",
+    "pt": "rock pele média",
+    "en": "sign of the horns medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤘🏾",
+    "pt": "rock pele média escura",
+    "en": "sign of the horns medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤘🏿",
+    "pt": "rock pele escura",
+    "en": "sign of the horns dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤙🏻",
+    "pt": "me liga pele clara",
+    "en": "call me hand light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤙🏼",
+    "pt": "me liga pele média clara",
+    "en": "call me hand medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤙🏽",
+    "pt": "me liga pele média",
+    "en": "call me hand medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤙🏾",
+    "pt": "me liga pele média escura",
+    "en": "call me hand medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤙🏿",
+    "pt": "me liga pele escura",
+    "en": "call me hand dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👈🏻",
+    "pt": "esquerda pele clara",
+    "en": "white left pointing backhand index light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👈🏼",
+    "pt": "esquerda pele média clara",
+    "en": "white left pointing backhand index medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👈🏽",
+    "pt": "esquerda pele média",
+    "en": "white left pointing backhand index medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👈🏾",
+    "pt": "esquerda pele média escura",
+    "en": "white left pointing backhand index medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👈🏿",
+    "pt": "esquerda pele escura",
+    "en": "white left pointing backhand index dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👉🏻",
+    "pt": "direita pele clara",
+    "en": "white right pointing backhand index light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👉🏼",
+    "pt": "direita pele média clara",
+    "en": "white right pointing backhand index medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👉🏽",
+    "pt": "direita pele média",
+    "en": "white right pointing backhand index medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👉🏾",
+    "pt": "direita pele média escura",
+    "en": "white right pointing backhand index medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👉🏿",
+    "pt": "direita pele escura",
+    "en": "white right pointing backhand index dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👆🏻",
+    "pt": "cima pele clara",
+    "en": "white up pointing backhand index light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👆🏼",
+    "pt": "cima pele média clara",
+    "en": "white up pointing backhand index medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👆🏽",
+    "pt": "cima pele média",
+    "en": "white up pointing backhand index medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👆🏾",
+    "pt": "cima pele média escura",
+    "en": "white up pointing backhand index medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👆🏿",
+    "pt": "cima pele escura",
+    "en": "white up pointing backhand index dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👇🏻",
+    "pt": "baixo pele clara",
+    "en": "white down pointing backhand index light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👇🏼",
+    "pt": "baixo pele média clara",
+    "en": "white down pointing backhand index medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👇🏽",
+    "pt": "baixo pele média",
+    "en": "white down pointing backhand index medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👇🏾",
+    "pt": "baixo pele média escura",
+    "en": "white down pointing backhand index medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👇🏿",
+    "pt": "baixo pele escura",
+    "en": "white down pointing backhand index dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👍🏻",
+    "pt": "joinha positivo pele clara",
+    "en": "thumbs up sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👍🏼",
+    "pt": "joinha positivo pele média clara",
+    "en": "thumbs up sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👍🏽",
+    "pt": "joinha positivo pele média",
+    "en": "thumbs up sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👍🏾",
+    "pt": "joinha positivo pele média escura",
+    "en": "thumbs up sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👍🏿",
+    "pt": "joinha positivo pele escura",
+    "en": "thumbs up sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👎🏻",
+    "pt": "negativo pele clara",
+    "en": "thumbs down sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👎🏼",
+    "pt": "negativo pele média clara",
+    "en": "thumbs down sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👎🏽",
+    "pt": "negativo pele média",
+    "en": "thumbs down sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👎🏾",
+    "pt": "negativo pele média escura",
+    "en": "thumbs down sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👎🏿",
+    "pt": "negativo pele escura",
+    "en": "thumbs down sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✊🏻",
+    "pt": "punho pele clara",
+    "en": "raised fist light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✊🏼",
+    "pt": "punho pele média clara",
+    "en": "raised fist medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✊🏽",
+    "pt": "punho pele média",
+    "en": "raised fist medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✊🏾",
+    "pt": "punho pele média escura",
+    "en": "raised fist medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "✊🏿",
+    "pt": "punho pele escura",
+    "en": "raised fist dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👊🏻",
+    "pt": "soco pele clara",
+    "en": "fisted hand sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👊🏼",
+    "pt": "soco pele média clara",
+    "en": "fisted hand sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👊🏽",
+    "pt": "soco pele média",
+    "en": "fisted hand sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👊🏾",
+    "pt": "soco pele média escura",
+    "en": "fisted hand sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👊🏿",
+    "pt": "soco pele escura",
+    "en": "fisted hand sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👏🏻",
+    "pt": "palmas pele clara",
+    "en": "clapping hands sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👏🏼",
+    "pt": "palmas pele média clara",
+    "en": "clapping hands sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👏🏽",
+    "pt": "palmas pele média",
+    "en": "clapping hands sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👏🏾",
+    "pt": "palmas pele média escura",
+    "en": "clapping hands sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👏🏿",
+    "pt": "palmas pele escura",
+    "en": "clapping hands sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙌🏻",
+    "pt": "mãos levantadas pele clara",
+    "en": "person raising both hands in celebration light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙌🏼",
+    "pt": "mãos levantadas pele média clara",
+    "en": "person raising both hands in celebration medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙌🏽",
+    "pt": "mãos levantadas pele média",
+    "en": "person raising both hands in celebration medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙌🏾",
+    "pt": "mãos levantadas pele média escura",
+    "en": "person raising both hands in celebration medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙌🏿",
+    "pt": "mãos levantadas pele escura",
+    "en": "person raising both hands in celebration dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👐🏻",
+    "pt": "mãos abertas pele clara",
+    "en": "open hands sign light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👐🏼",
+    "pt": "mãos abertas pele média clara",
+    "en": "open hands sign medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👐🏽",
+    "pt": "mãos abertas pele média",
+    "en": "open hands sign medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👐🏾",
+    "pt": "mãos abertas pele média escura",
+    "en": "open hands sign medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👐🏿",
+    "pt": "mãos abertas pele escura",
+    "en": "open hands sign dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤲🏻",
+    "pt": "palmas juntas pele clara",
+    "en": "palms up together light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤲🏼",
+    "pt": "palmas juntas pele média clara",
+    "en": "palms up together medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤲🏽",
+    "pt": "palmas juntas pele média",
+    "en": "palms up together medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤲🏾",
+    "pt": "palmas juntas pele média escura",
+    "en": "palms up together medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🤲🏿",
+    "pt": "palmas juntas pele escura",
+    "en": "palms up together dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙏🏻",
+    "pt": "oração obrigado pele clara",
+    "en": "person with folded hands light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙏🏼",
+    "pt": "oração obrigado pele média clara",
+    "en": "person with folded hands medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙏🏽",
+    "pt": "oração obrigado pele média",
+    "en": "person with folded hands medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙏🏾",
+    "pt": "oração obrigado pele média escura",
+    "en": "person with folded hands medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🙏🏿",
+    "pt": "oração obrigado pele escura",
+    "en": "person with folded hands dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "💪🏻",
+    "pt": "força músculo pele clara",
+    "en": "flexed biceps light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "💪🏼",
+    "pt": "força músculo pele média clara",
+    "en": "flexed biceps medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "💪🏽",
+    "pt": "força músculo pele média",
+    "en": "flexed biceps medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "💪🏾",
+    "pt": "força músculo pele média escura",
+    "en": "flexed biceps medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "💪🏿",
+    "pt": "força músculo pele escura",
+    "en": "flexed biceps dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👶🏻",
+    "pt": "bebê pele clara",
+    "en": "baby light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👶🏼",
+    "pt": "bebê pele média clara",
+    "en": "baby medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👶🏽",
+    "pt": "bebê pele média",
+    "en": "baby medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👶🏾",
+    "pt": "bebê pele média escura",
+    "en": "baby medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👶🏿",
+    "pt": "bebê pele escura",
+    "en": "baby dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑🏻",
+    "pt": "pessoa pele clara",
+    "en": "adult light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑🏼",
+    "pt": "pessoa pele média clara",
+    "en": "adult medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑🏽",
+    "pt": "pessoa pele média",
+    "en": "adult medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑🏾",
+    "pt": "pessoa pele média escura",
+    "en": "adult medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "🧑🏿",
+    "pt": "pessoa pele escura",
+    "en": "adult dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👨🏻",
+    "pt": "homem pele clara",
+    "en": "man light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👨🏼",
+    "pt": "homem pele média clara",
+    "en": "man medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👨🏽",
+    "pt": "homem pele média",
+    "en": "man medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👨🏾",
+    "pt": "homem pele média escura",
+    "en": "man medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👨🏿",
+    "pt": "homem pele escura",
+    "en": "man dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👩🏻",
+    "pt": "mulher pele clara",
+    "en": "woman light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👩🏼",
+    "pt": "mulher pele média clara",
+    "en": "woman medium light skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👩🏽",
+    "pt": "mulher pele média",
+    "en": "woman medium skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👩🏾",
+    "pt": "mulher pele média escura",
+    "en": "woman medium dark skin tone",
+    "category": "people"
+  },
+  {
+    "emoji": "👩🏿",
+    "pt": "mulher pele escura",
+    "en": "woman dark skin tone",
+    "category": "people"
+  }
+]

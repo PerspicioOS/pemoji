@@ -1,0 +1,17 @@
+Source: pemoji
+Section: utils
+Priority: optional
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Build-Depends: debhelper-compat (= 13), cmake (>= 3.21), ninja-build, python3, qt6-base-dev (>= 6.7), qt6-declarative-dev (>= 6.7), qt6-declarative-dev-tools, qml6-module-perspicio-ui (>= 0.1.4)
+Standards-Version: 4.7.0
+Homepage: https://github.com/PerspicioOS/pemoji
+Vcs-Git: https://github.com/PerspicioOS/pemoji.git
+Vcs-Browser: https://github.com/PerspicioOS/pemoji
+Rules-Requires-Root: no
+
+Package: pemoji
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, qml6-module-perspicio-ui (>= 0.1.4), qml6-module-perspicio-ui (<< 0.2~), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, fonts-noto-color-emoji, qt6-svg-plugins
+Description: seletor local de emojis do Perspicio OS
+ Pesquisa em português e inglês, categorias, favoritos e recentes opcionais.
+ Usa a biblioteca Perspicio UI e não realiza conexões de rede.

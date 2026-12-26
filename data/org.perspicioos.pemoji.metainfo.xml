@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+ <id>org.perspicioos.pemoji</id>
+ <name>PEmoji</name>
+ <summary>Local emoji picker</summary>
+ <summary xml:lang="pt-BR">Seletor local de emojis</summary>
+ <metadata_license>CC0-1.0</metadata_license>
+ <project_license>MIT</project_license>
+ <description><p>Search, browse and copy emojis with local favorites and optional recent history.</p></description>
+ <launchable type="desktop-id">pemoji.desktop</launchable>
+ <releases><release version="0.1.0" date="2026-12-26"/></releases>
+</component>
